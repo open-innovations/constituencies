@@ -17,10 +17,10 @@
 		"tools":{
 			"filter":{"label":"filterLabel"}
 		},
-		"tooltip":"<strong>{{ n }}</strong><br />Fish and chip shops: <strong>{{ 2026-12 | \"0\" }}</strong>",
-		"value":"2026-12",
+		"tooltip":"<strong>{{ n }}</strong><br />Fish and chip shops: <strong>{{ 2027-01 | \"0\" }}</strong>",
+		"value":"2027-01",
 		"width":600
 	},
-	"date":"2026-12-01T22:29",
+	"date":"2027-01-01T00:33",
 	"title":"Fish and chip shops (UK)"
 }
